@@ -1,0 +1,70 @@
+Map :
+Le château sera forcément à côté d'un village
+Reste à voir si il y a plusieurs châteaux
+
+La carte village sera donc entourer possiblement d'une map château mais faire attention qu'il n'y ait pas trop de château (en générer un pour commencer)
+
+La map dans laquelle est le joueur est forcément entourée de la map précédente
+
+La map montagne et caverne sont plus ou moins liées
+
+Une carte n'est pas forcément entouré de zone différente (ex: village entouré de village) pour éviter que la carte globale soit trop petite
+
+Essayer de faire une carte qui se génère de façon aléatoire au début d'une nouvelle partie puis faire une carte qui se met à jour après avoir visiter une nouvelle zone
+map =[
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+]
+
+
+
+L'action explorer renvoie donc les zones au nord, sud, est et ouest et demande dans quelle zone se rendre
+Afficher entre parenthèse la carte précédemment visiter
+Voir pour mettre en gras la zone où le joueur se trouve pour qu'il puisse se repérer
+
+Save : 
+Essayer d'implémenter une fonction de sauvegarde et de réinitialisation
+
+Méchaniques : 
+Combat --> exp pour améliorer ses stats, drop (craft ?) : armes..., loot de monstres
+           pièces
+Magasin dans les villages --> stuff à acheter, de quoi se soigner...
+                              possibilité de vendre nos anciens équipements + loots
+                              remplir le stock au bout d'un certains nombre de mouvements
+Forgeron : demande un certain nombre de matériau pour améliorer les outils/arme/armure                              
+
+
+Action inventaire :
+Proposer de :
+-consulter l'inventaire --> afficher l'inventaire des ressources
+-consulter la map visitée par le joueur
+-voir l'équipement (peut-être être capable de le modifier)
+-limite de ressources qu'on pourra augmenter ultérieurement
+-afficher la ou les quêtes en cours
+
+Corriger la fonction qui définie les stats pour qu'elle n'additionne pas toutes les armes par exemple mais seulement celle équipée (si système d'équipement) ou celle la plus puissante
+
+
+Voir si je rajoute des bonus de levels de métier
+Fabrication de certains objets type lingots de fer pour équipements, autres pour des quêtes, ect...
+
+
+Reste à finir de coder le combat
+
+Pour les récompenses de quêtes, en plus / à la place de donner des pièces d'or, donner des équimements / matériaux
+Pour la carte peut-être placer de force certaines régions
+Voir pour régler le spawn permanent du château
+
+
+
+
+
+1: 'Vous devrez collecter les ressources suivantes : 7 Herbes (0 / 7 possédés)'
